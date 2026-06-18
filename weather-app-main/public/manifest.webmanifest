@@ -1,0 +1,34 @@
+{
+  "name": "Climora Weather",
+  "short_name": "Climora",
+  "description": "Smart weather intelligence with worldwide search, interactive maps, AQI, alerts, forecasts, favorites, and installable PWA support.",
+  "start_url": "/",
+  "scope": "/",
+  "display": "standalone",
+  "orientation": "portrait-primary",
+  "background_color": "#d7f2ff",
+  "theme_color": "#0f172a",
+  "categories": ["weather", "utilities", "travel"],
+  "icons": [
+    {
+      "src": "/favicon.svg",
+      "sizes": "any",
+      "type": "image/svg+xml",
+      "purpose": "any maskable"
+    }
+  ],
+  "shortcuts": [
+    {
+      "name": "Open Current Weather",
+      "short_name": "Current",
+      "url": "/",
+      "icons": [
+        {
+          "src": "/favicon.svg",
+          "sizes": "any",
+          "type": "image/svg+xml"
+        }
+      ]
+    }
+  ]
+}
